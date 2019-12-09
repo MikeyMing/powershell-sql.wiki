@@ -25,7 +25,8 @@ It will then continue to restore the database.  The parameters relevant to this 
 
 Some configurations are then applied
 
-* it will set the owner, depending on the value of the -RetainOwnerName parameter
+* It will set the owner, depending on the value of the -RetainOwnerName parameter
+* It will rename the files according to the target database name.  It will do this by finding the common part of the name, e.g. if source database is call dbProd with datafile dbprod.mdf then target database with name dbDev will have a datafile called dbDev.mdf.  The location of the files is based on the default paths on the instance.
 * It will run a DBCC check, unless the -NoDBCC parameter is supplied
 * If -CopyUserRoles is specified, it will reinstate any roles that were the target database before it was refreshed from the source
 * If -CreateLoginsIfTheyDoNotExist is specified, it will create any required logins for that database from the source instance
