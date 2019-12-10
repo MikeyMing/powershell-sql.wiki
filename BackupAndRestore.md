@@ -56,3 +56,9 @@ This command will replicate a database from one server to another
 `BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $true -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share`
 
 It assumes that the target server does not exist.
+
+The following does similar, except it is overwriting an existing database on the target:
+
+`BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $False -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share -OverwriteTarget $true -TakeTargetOffline $true`
+
+Note that the `-CreateDatabase` parameter has been changed to `$False` and `-OverwriteTarget $true -TakeTargetOffline $true` have been specified.
