@@ -7,7 +7,7 @@ This is useful for determining what parts (if any) of a database are being writt
 This will look at the DBA database on the local instance and uses the PowerShell Format-Table cmdlet to format the output for us.
 
 Example output follows:
-
+![](https://github.com/MikeyMing/powershell-sql/blob/master/Get-LastUpdatedTablesForDatabase.PNG)
 `TableName           user_updates userSeeks UserScans UserLookups LastUpdate          StartupTime        
 ---------           ------------ --------- --------- ----------- ----------          -----------        
 CaptureLogins               3224         0         5           0 06/12/2019 13:36:45 06/12/2019 07:37:25
