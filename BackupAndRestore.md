@@ -12,8 +12,9 @@ Some of the frustrations of a manual refresh process are
 * Optionally, for completion emails, an SMTP server with access to send mails for the operator.  If the operators account is furnished with an email address in AD then this will be used, otherwise an email address can be supplied as a parameter.
 * Optionally, for logging to a database table, the log table needs to be created, and the $DBAInstance and $DBADatabase variables need to be set.
 
-This process will  
+# Description of the Process
 
+## Checks
 It will check all requirements before hand so that the operation can be done in one command and any errors will most likely be flagged straight away rather than for example when the target is being restored.
 
 Some of the checks that are done are
@@ -23,6 +24,7 @@ Some of the checks that are done are
 * Checks if the specified database is part of an AlwaysOn group
 * Checks that the database does not exist if the CreateDatabase parameter is not set to true
 
+## Parameters
 It will then continue to restore the database.  The parameters relevant to this stage are as follows
 * -SourceInstance, -SourceDatabase, -TargetInstance and -TargetDatabase provide the details for source and target databases (required)
 * -BackupLocation  This is an area on the network which is accessible to both source and target instances where the backup files are created and restored from. (required)
@@ -36,6 +38,8 @@ It will then continue to restore the database.  The parameters relevant to this 
 * -IntermediateInstance If specified, the database will be copied to the instance specified before being subsequently backed up again and restored onto the target instance.  This is useful when migrating from a source version that is too far behind the target instance version and a direct upgrade path is not supported
 -DontBackupTargetInstance By default the script will take a backup of the target database concurrently with the source database.
 * -MarkAsRetain Will label the backup filename to include the word 'retain'  This would be useful when doing a migration so that a final archive from the source system is not removed (a check for the word 'retain' could be made in the removal script)
+
+## Configurations
 
 Some configurations are then applied
 
