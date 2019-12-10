@@ -72,4 +72,6 @@ In the following example, the target machine is out of space on the destinations
 
 ![](https://github.com/MikeyMing/powershell-sql/blob/master/Images/Lowspace.PNG)
 
+When the backup and restore is in progress, a progress bar will be displayed
 
+![](https://github.com/MikeyMing/powershell-sql/blob/master/Images/InProgress.PNG)
