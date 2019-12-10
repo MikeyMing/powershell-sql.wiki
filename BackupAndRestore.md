@@ -48,3 +48,11 @@ Some configurations are then applied
 * If -UpdateStats is specified, it will run stats update on target
 * It will run any script specified in the -ScriptToRunOnTarget parameter
 * It will apply the value of the Trutworthy bit from the source instance
+
+Examples
+
+This command will replicate a database from one server to another
+
+`BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $true -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share`
+
+It assumes that the target server does not exist.
