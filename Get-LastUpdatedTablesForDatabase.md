@@ -10,7 +10,7 @@ Example output follows:
 ![](https://github.com/MikeyMing/powershell-sql/blob/master/Get-LastUpdatedTablesForDatabase.PNG)
 
 
-Here we can see that the `CaptureLogins` and `Log` table are being written to, at least since the server was last restarted as these all have non-zero values in the `user_updates` and `LastUpdate` columns.
+Here we can see that the `CaptureLogins` and `Log` table are being written to, at least since the server was last restarted as these all have non-zero values in the `user_updates` and `LastUpdate` columns.  Equally, the longer the instance has been up, the more reliable the data.
 
 We need to be careful about drawing any conclusions from the Seeks and Updates columns, as these may be coming from housekeeping jobs, although a very high number is usually indicative of user access.
 
