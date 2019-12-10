@@ -4,7 +4,7 @@ This is useful for determining what parts (if any) of a database are being writt
 ## Usage
 `Get-LastUpdatedTablesForDatabase -instance . -Database DBA | ft`
 
-This will look at the DBA database on the local instance and uses the PowerShell Format-Table cmdlet to format the output for us.
+This will look at the DBA database on the local instance and uses the PowerShell `Format-Table` cmdlet to format the output for us.
 
 Example output follows:
 ![](https://github.com/MikeyMing/powershell-sql/blob/master/Get-LastUpdatedTablesForDatabase.PNG)
