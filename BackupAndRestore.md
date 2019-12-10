@@ -75,3 +75,7 @@ In the following example, the target machine is out of space on the destinations
 When the backup and restore is in progress, a progress bar will be displayed
 
 ![](https://github.com/MikeyMing/powershell-sql/blob/master/Images/InProgress.PNG)
+
+When the operation is complete, an email will be sent to the operator.  This will give a summary of the parameters used, and will mdisplay the log, if logging is enabled.  Is there was an error, this will be indicated, and the error message will be displayed.
+
+https://github.com/MikeyMing/powershell-sql/blob/master/Images/completionemail.PNG
