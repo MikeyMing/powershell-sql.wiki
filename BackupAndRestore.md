@@ -1,4 +1,6 @@
-This routine will take a copy of a database from the source server and restore it onto the specified destination server.  This is a very common requirement for a DBA and is a manualy intensive process that ought to include a lot of checks and configurations to the restored database.  A common source of frustration is when performing a backup and restore the process fails due to  
+This routine will take a copy of a database from the source server and restore it onto the specified destination server.  This is a very common requirement for a DBA and is a manualy intensive process that ought to include a lot of checks and configurations to the restored database.  
+
+This process will  
 
 It will check all requirements before hand so that the operation can be done in one command and any errors will most likely be flagged straight away rather than for example when the target is being restored.
 
