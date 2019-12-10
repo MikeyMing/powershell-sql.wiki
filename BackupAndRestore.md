@@ -1,7 +1,15 @@
 This routine will take a copy of a database from the source server and restore it onto the specified destination server.  This is a very common requirement for a DBA and is a manualy intensive process that ought to include a lot of checks and configurations to the restored database.  
 
 Some of the frustrations of a manual refresh process are
-* 
+* it being a resource intensive process.  One has to 'babysit' the different stages which takes up time, especially on larger databases.  One has to check 
+* the process failing half way through.  This could be because of lack of space on the target machine, the wrong version of SQL, a missing certificate on the target.  It would be more efficient if these scenarios were checked at the start so any problems could be identified and rectified.
+* It is easy to miss out critical steps, e.g. not setting the compatibility level to match the new version, not setting the recovery model correctly, having an incorrect database owner are all common issues when refreshes are done manually
+
+Prerequisites
+* There needs to be file share area that is accessible to both SQL Servers service accounts with read and write permissions.  The operator also need read and write to this area.
+* The operator needs to have sysadmin on both instances.
+* Optionally, for completion emails, an SMTP server with access to send mails for the operator.  If the operators account is furnished with an email address in AD then this will be used, otherwise an email address can be supplied as a parameter.
+* Optionally, for logging to a database table, the log table needs to be created, and the $DBAInstance and $DBADatabase variables need to be set.
 
 This process will  
 
