@@ -5,7 +5,7 @@ Some of the frustrations of a manual refresh process are
 * the process failing half way through.  This could be because of lack of space on the target machine, the wrong version of SQL, a missing certificate on the target.  It would be more efficient if these scenarios were checked at the start so any problems could be identified and rectified.
 * It is easy to miss out critical steps, e.g. not setting the compatibility level to match the new version, not setting the recovery model correctly, having an incorrect database owner are all common issues when refreshes are done manually
 
-Prerequisites
+# Prerequisites
 * There needs to be file share area that is accessible to both SQL Servers service accounts with read and write permissions.  The operator also need read and write to this area.
 * The operator needs to have sysadmin on both instances.
 * Optionally, for completion emails, an SMTP server with access to send mails for the operator.  If the operators account is furnished with an email address in AD then this will be used, otherwise an email address can be supplied as a parameter.
@@ -49,7 +49,7 @@ Some configurations are then applied
 * It will run any script specified in the -ScriptToRunOnTarget parameter
 * It will apply the value of the Trutworthy bit from the source instance
 
-Examples
+# Examples
 
 This command will replicate a database from one server to another
 
