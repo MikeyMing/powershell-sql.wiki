@@ -10,7 +10,10 @@ Some of the frustrations of a manual refresh process are
 * There needs to be file share area that is accessible to both SQL Servers service accounts with read and write permissions.  The operator also need read and write to this area.
 * The operator needs to have sysadmin on both instances.
 * Optionally, for completion emails, an SMTP server with access to send mails for the operator.  If the operators account is furnished with an email address in AD then this will be used, otherwise an email address can be supplied as a parameter.
-* Optionally, for logging to a database table, the log table needs to be created, and the $DBAInstance and $DBADatabase variables need to be set.
+* Optionally, for logging to a database table, the log table needs to be created, and the `$DBAInstance` and `$DBADatabase` variables need to be set.
+* The library needs to be loaded.  This is done by 'dot sourcing' the ps1 file as follows
+
+`. "\\SERVER\Share\Path\DBALibrary.ps1"`
 
 # Description of the Process
 
