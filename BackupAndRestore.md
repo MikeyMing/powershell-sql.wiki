@@ -26,13 +26,13 @@ Some of the checks that are done are
 
 ## Parameters
 It will then continue to restore the database.  The parameters relevant to this stage are as follows
-* -SourceInstance, -SourceDatabase, -TargetInstance and -TargetDatabase provide the details for source and target databases (required)
-* -BackupLocation  This is an area on the network which is accessible to both source and target instances where the backup files are created and restored from. (required)
-* -CompatabilityLevel  One of ('SetLatest','Retain','100','110','120','130','140') where 'SetLatest' will set to the latest available on the target server, and 'Retain' will preserve the value from the source server.  (required)
-* -RecoveryModel One of ('SIMPLE','FULL','Retain') where 'Retain' will copy the value from the source database (required)
-* -BatchMode  This allows the script to continue silently without any prompts.
-* -Differential allows a backup to be applied with the NORECOVERY option so that a differential backup can then be applied to update any changes.  This is useful when migrating large databases and minimising the downtime on the source server.
-* -CopyOnly This will mark the backup as copy only, so differentials are not affected.  This is the default
+* `-SourceInstance, -SourceDatabase, -TargetInstance` and `-TargetDatabase` provide the details for source and target databases (required)
+* `-BackupLocation`  This is an area on the network which is accessible to both source and target instances where the backup files are created and restored from. (required)
+* `-CompatabilityLevel`  One of `('SetLatest','Retain','100','110','120','130','140')` where `'SetLatest'` will set to the latest available on the target server, and `'Retain'` will preserve the value from the source server.  (required)
+* `-RecoveryModel` One of `('SIMPLE','FULL','Retain')` where `'Retain'` will copy the value from the source database (required)
+* `-BatchMode`  This allows the script to continue silently without any prompts.
+* `-Differential` allows a backup to be applied with the `NORECOVERY` option so that a differential backup can then be applied to update any changes.  This is useful when migrating large databases and minimizing the downtime on the source server.
+* `-CopyOnly` This will mark the backup as copy only, so differentials are not affected.  This is the default
 * -WaitForManualRestore  This will allow the user to benefit from the automation of the script, but allow a BAK file location to be supplied
 * -DontCheckSpace This skips the space check on the target instance.  It is useful for testing
 * -IntermediateInstance If specified, the database will be copied to the instance specified before being subsequently backed up again and restored onto the target instance.  This is useful when migrating from a source version that is too far behind the target instance version and a direct upgrade path is not supported
