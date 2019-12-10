@@ -67,3 +67,9 @@ The following does similar, except it is overwriting an existing database on the
 `BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $False -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share -OverwriteTarget $true -TakeTargetOffline $true`
 
 Note that the `-CreateDatabase` parameter has been changed to `$False` and `-OverwriteTarget $true -TakeTargetOffline $true` have been specified.
+
+In the following example, the target machine is out of space on the destinations drives, a warning is displayed.  The user can select `Y` to continue, or can use the `-BatchMode` parameter to prevent the prompts.
+
+![](https://github.com/MikeyMing/powershell-sql/blob/master/Images/Lowspace.PNG)
+
+
