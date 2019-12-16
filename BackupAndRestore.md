@@ -13,7 +13,8 @@ The library is designed to as flexible as possible.  Environment dependent featu
 * There needs to be file share area that is accessible to both SQL Servers service accounts with read and write permissions.  The operator also need read and write to this area.
 * The operator needs to have sysadmin on both instances.
 * Optionally, for completion emails, an SMTP server with access to send mails for the operator.  If the operators account is furnished with an email address in AD then this will be used, otherwise an email address can be supplied as a parameter.
-* Optionally, for logging to a database table, the log table needs to be created, and the `$DBAInstance` and `$DBADatabase` variables need to be set.  See the page on [creating the logging table and procedure ](https://github.com/MikeyMing/powershell-sql/blob/master/CREATE-Log.sql) for more information.
+* Optionally, for logging to a database table, the log table needs to be created, and the `$DBAInstance` and `$DBADatabase` variables need to be set.  See the page on [creating the logging table and procedure ](https://github.com/MikeyMing/powershell-sql/blob/master/CREATE-Log.sql) for more information.  If these are not set the script will continue but logging to a table will not be enbabled.
+* Optionally, the SMTP server needs to be set by furnishing the `$SMTPServer` variable in the script.
 * The library needs to be loaded.  This is done by 'dot sourcing' the ps1 file as follows
 
 `. "\\SERVER\Share\Path\DBALibrary.ps1"`
