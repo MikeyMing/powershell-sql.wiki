@@ -55,7 +55,7 @@ Some configurations are then applied
 * It will run a DBCC check, unless the `-NoDBCC` parameter is supplied
 * If `-CopyUserRoles` is specified, it will reinstate any roles that were the target database before it was refreshed from the source
 * If `-CreateLoginsIfTheyDoNotExist` is specified, it will create any required logins for that database from the source instance
-* If `-ChangeCollatio`n parameter is specified, it will change the collation of any objects that do not match the collation specified
+* If `-ChangeCollation` parameter is specified, it will change the collation of any objects that do not match the collation specified to the value specified in the `-Collation` parameter.
 * If `-ShrinkLog` is specified, it will shrink the log on the target database
 * If `-UpdateStats` is specified, it will run stats update on target
 * It will run any script specified in the `-ScriptToRunOnTarget` parameter
