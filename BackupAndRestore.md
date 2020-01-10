@@ -1,7 +1,17 @@
+# Quickstart
+Copy the DBALibrary.ps1 file to a location locally and 'dot source' it to enable the functions.
+
+e.g.
+`. "c:\PowerShellScripts\DBALibrary.ps1"`
+
+Then, from a PowerShell window, execute the function. e.g.
+
+`BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $False -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share -OverwriteTarget $true -TakeTargetOffline $true`
+
 Please contact me at mikefle@gmail.com with any queries.
 
 # Overview
-This routine will take a copy of a database from the source server and restore it onto the specified destination server.  This is a very common requirement for a DBA and is a manualy intensive process that ought to include a lot of checks and configurations to the restored database.  
+This routine will take a copy of a database from the source server and restore it onto the specified destination server.  This is a very common requirement for a DBA and is a manually intensive process that ought to include a lot of checks and configurations to the restored database.  
 
 Some of the frustrations of a manual refresh process are
 * it being a resource intensive process.  One has to 'babysit' the different stages which takes up time, especially on larger databases.  One has to check 
