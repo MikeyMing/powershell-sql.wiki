@@ -6,7 +6,7 @@ e.g.
 
 Then, from a PowerShell window, execute the function. e.g.
 
-`BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $False -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share -OverwriteTarget $true -TakeTargetOffline $true`
+`BackupAndRestore -SourceInstance SOURCEINSTANCE -SourceDatabase SOURCEDB -TargetInstance TARGETINSTANCE -TargetDatabase TARGETDB -CreateDatabase $True -CompatabilityLevel SetLatest -RecoveryModel SIMPLE -BackupPath \\server\share`
 
 Please contact me at mikefle@gmail.com with any queries.
 
