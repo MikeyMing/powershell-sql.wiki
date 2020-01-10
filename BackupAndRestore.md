@@ -1,7 +1,6 @@
 # Quickstart
-Copy the DBALibrary.ps1 file to a location locally and 'dot source' it to enable the functions.
+Copy the DBALibrary.ps1 file to a location locally and 'dot source' it to enable the functions.  e.g.
 
-e.g.
 `. "c:\PowerShellScripts\DBALibrary.ps1"`
 
 Then, from a PowerShell window, execute the function. e.g.
