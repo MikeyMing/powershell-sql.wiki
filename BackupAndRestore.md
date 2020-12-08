@@ -56,6 +56,10 @@ It will then continue to restore the database.  The parameters relevant to this 
 * `-IntermediateInstance` If specified, the database will be copied to the instance specified before being subsequently backed up again and restored onto the target instance.  This is useful when migrating from a source version that is too far behind the target instance version and a direct upgrade path is not supported
 `-DontBackupTargetInstance` By default the script will take a backup of the target database concurrently with the source database.
 * `-MarkAsRetain` Will label the backup filename to include the word 'retain'  This would be useful when doing a migration so that a final archive from the source system is not removed (a check for the word 'retain' could be made in the removal script)
+* `-NumberOfBackupsToRetain` Will delete the previous backups, leaving the number specified.  Will delete the target database backups only if `-DontBackupTargetInstance`  is false.
+* `-MaxTransferSize` Sent as a WITH parameter to the BACKUP command.  Values are environment specific and can have a significant effect on performance.
+* `-BufferCount` Sent as a WITH parameter to the BACKUP command.  Values are environment specific and can have a significant effect on performance.
+* `-BlockSize` Sent as a WITH parameter to the BACKUP command.  Values are environment specific and can have a significant effect on performance.
 
 ## Configurations
 
